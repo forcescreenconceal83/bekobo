@@ -1,0 +1,12 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+debug.log
+node_modules
+.DS_Store
+# Dev folders of vendor packages: not needed at runtime, and some run code when requested over
+# HTTP (web3p's docker/php/composer-setup.php fetches and writes files, ratchet's
+# tests/ab/startServer.php starts a WebSocket server). Kept out after a composer install.
+vendor/*/*/docker/
+vendor/*/*/test/
+vendor/*/*/tests/
+vendor/*/*/examples/
+vendor/*/*/benchmarks/

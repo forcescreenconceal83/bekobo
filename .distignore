@@ -1,0 +1,16 @@
+/.git
+/.github
+/.wordpress-org
+.gitignore
+.distignore
+.gitattributes
+readme.md
+phpcs.xml
+gulpfile.mjs
+package.json
+package-lock.json
+/vendor/*/*/docker
+/vendor/*/*/test
+/vendor/*/*/tests
+/vendor/*/*/examples
+/vendor/*/*/benchmarks
